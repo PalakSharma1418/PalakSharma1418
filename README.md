@@ -37,11 +37,6 @@ Always curious to learn and explore new technologies to build impactful projects
 
 ---
 
-## 🏆 GitHub Trophies  
-![Trophies](https://github-profile-trophy.vercel.app/?username=PalakSharma1418&theme=radical&margin-w=15&margin-h=15)  
-
----
-
 💌 **Let’s Connect!**  
 If you’d like to collaborate or just say hi, feel free to reach out at:  
 📧 **palaksharma1418@gmail.com**
